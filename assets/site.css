@@ -1,12 +1,19 @@
 :root {
-  --ink: #24343a;
-  --cream: #f8f5ef;
-  --sage: #dce7df;
-  --teal: #9fbebe;
-  --blue: #607d9d;
-  --peach: #edcdb8;
-  --coral: #be7d66;
-  --line: rgba(36, 52, 58, .12);
+  --ink: #34433c;
+  --cream: #fbfaf7;
+  --sage: #e8f0e8;
+  --teal: #b8d0c1;
+  --blue: #8ba99a;
+  --peach: #f2ded0;
+  --coral: #647d68;
+  --line: rgba(52, 67, 60, .12);
+  --emerald: #647d68;
+  --deep: #e8f0e8;
+  --charcoal: #fbfaf7;
+  --ivory: #34433c;
+  --gold: #8ba99a;
+  --goldlight: #c7d7c2;
+  --terracotta: #8ba99a;
 }
 
 body {
@@ -66,8 +73,8 @@ body {
 .quote:hover,
 .btn:hover {
   transform: translateY(-2px);
-  background: #ad7059;
-  box-shadow: 0 12px 28px rgba(190, 125, 102, .24);
+  background: #586f5b;
+  box-shadow: 0 12px 28px rgba(83, 108, 87, .2);
 }
 
 .btn.outline {
@@ -80,8 +87,8 @@ body {
 .hero {
   min-height: 650px;
   background:
-    linear-gradient(90deg, rgba(32, 50, 58, .88) 0%, rgba(54, 78, 84, .58) 46%, rgba(54, 78, 84, .08) 100%),
-    url("../w-1.webp") center/cover;
+    linear-gradient(90deg, rgba(43, 57, 49, .7) 0%, rgba(61, 79, 65, .38) 54%, rgba(61, 79, 65, .04) 100%),
+    url("../grc-1-opt.webp") center 42%/cover;
 }
 
 .hero h1 {
@@ -91,7 +98,7 @@ body {
 }
 
 .hero h1 em {
-  color: #edcdb8;
+  color: #f2ded0;
 }
 
 .hero p {
@@ -105,7 +112,7 @@ body {
 }
 
 .hero .eyebrow {
-  color: #f1d2bd;
+  color: #f2ded0;
 }
 
 .stats {
@@ -131,6 +138,24 @@ body {
 
 .section.light {
   background: var(--sage);
+}
+
+.section.light .split p,
+.section.light .section-head p,
+.section.light .feature-list span,
+.section.light .tile p {
+  color: #596b5f;
+}
+
+.feature-list b,
+.section h2,
+.page-title,
+.step h3 {
+  color: var(--ink);
+}
+
+.footer h4 {
+  color: var(--ink);
 }
 
 .tile {
@@ -181,18 +206,16 @@ body {
 }
 
 .cta {
-  background:
-    linear-gradient(120deg, rgba(71, 99, 105, .96), rgba(96, 125, 157, .92)),
-    url("../w-1.webp") center/cover;
-  color: #fff;
+  background: linear-gradient(120deg, #dfece1, #eff3e8);
+  color: var(--ink);
 }
 
 .cta p {
-  color: #edf3f1;
+  color: #52635a;
 }
 
 .cta h2 {
-  color: #fff;
+  color: var(--ink);
 }
 
 .footer {
@@ -202,7 +225,7 @@ body {
 
 .pagehero {
   background:
-    linear-gradient(100deg, rgba(237, 205, 184, .72), rgba(220, 231, 223, .92)),
+    linear-gradient(100deg, rgba(242, 222, 208, .82), rgba(232, 240, 232, .94)),
     url("../assets/material-interior.svg") right center/cover;
   border-bottom: 1px solid var(--line);
 }
@@ -340,15 +363,25 @@ body {
   outline: none;
 }
 
-.reveal {
-  opacity: 0;
-  transform: translateY(18px);
-  transition: opacity .7s ease, transform .7s ease;
+.section { background: var(--cream); }
+
+.section.light { background: var(--sage); }
+
+.gallerygrid a:nth-child(n) { grid-column: span 4; height: 340px; }
+
+.gallerygrid a:nth-child(3n + 1) { grid-column: span 4; }
+
+.portfolio-filter { margin-bottom: 34px; }
+
+.gallerygrid span {
+  padding: 48px 22px 18px;
+  font-family: var(--sans);
+  font-size: 16px;
+  font-weight: 600;
 }
 
-.reveal.visible {
-  opacity: 1;
-  transform: translateY(0);
+.lightbox {
+  background: rgba(35, 48, 41, .9);
 }
 
 @media (max-width: 900px) {
