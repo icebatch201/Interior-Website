@@ -4,18 +4,16 @@
 
   const differenceImage = document.querySelector(".section.light .split > img");
   if (differenceImage) {
-    const animatedArtwork = document.createElement("div");
-    animatedArtwork.className = "difference-art";
-    animatedArtwork.setAttribute("role", "img");
-    animatedArtwork.setAttribute("aria-label", "Animated pastel composition inspired by light, materials, and interior spaces");
-    animatedArtwork.innerHTML = [
-      '<span class="difference-art__orb difference-art__orb--sage"></span>',
-      '<span class="difference-art__orb difference-art__orb--peach"></span>',
-      '<span class="difference-art__orb difference-art__orb--blue"></span>',
-      '<span class="difference-art__line"></span>',
-      '<span class="difference-art__caption"><small>ARTEM CLAVA</small>Light · Material · Space</span>'
+    const projectImages = document.createElement("div");
+    projectImages.className = "difference-art";
+    projectImages.setAttribute("role", "group");
+    projectImages.setAttribute("aria-label", "Interior and artwork project photographs");
+    projectImages.innerHTML = [
+      '<figure class="difference-art__tile difference-art__tile--feature"><img src="./upload-18.webp" alt="Botanical relief artwork in a warm, sunlit interior" loading="lazy"><figcaption>Botanical relief</figcaption></figure>',
+      '<figure class="difference-art__tile"><img src="./upload-8.webp" alt="Sculptural heron artwork displayed beside a floor lamp" loading="lazy"><figcaption>Artful details</figcaption></figure>',
+      '<figure class="difference-art__tile"><img src="./fc-1.webp" alt="Colorful stained-glass artwork across a modern facade" loading="lazy"><figcaption>Material & light</figcaption></figure>'
     ].join("");
-    differenceImage.replaceWith(animatedArtwork);
+    differenceImage.replaceWith(projectImages);
   }
 
   if (menu && nav) {
