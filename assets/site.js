@@ -2,6 +2,22 @@
   const menu = document.getElementById("menu");
   const nav = document.getElementById("nav");
 
+  const differenceImage = document.querySelector(".section.light .split > img");
+  if (differenceImage) {
+    const animatedArtwork = document.createElement("div");
+    animatedArtwork.className = "difference-art";
+    animatedArtwork.setAttribute("role", "img");
+    animatedArtwork.setAttribute("aria-label", "Animated pastel composition inspired by light, materials, and interior spaces");
+    animatedArtwork.innerHTML = [
+      '<span class="difference-art__orb difference-art__orb--sage"></span>',
+      '<span class="difference-art__orb difference-art__orb--peach"></span>',
+      '<span class="difference-art__orb difference-art__orb--blue"></span>',
+      '<span class="difference-art__line"></span>',
+      '<span class="difference-art__caption"><small>ARTEM CLAVA</small>Light · Material · Space</span>'
+    ].join("");
+    differenceImage.replaceWith(animatedArtwork);
+  }
+
   if (menu && nav) {
     menu.addEventListener("click", () => {
       const open = nav.classList.toggle("open");
